@@ -6,9 +6,8 @@ narrator: Deutsch Female
 comment:  Lernpfad Quantenphysik für den Grundkurs Physik, Jahrgangsstufe 12.
           Kapitel 1: Der Fotoeffekt (60 min, selbstständige Erarbeitung).
           Weitere Kapitel werden als neue "##"-Abschnitte am Ende angefügt.
-          Vor der Nutzung in @ZEITSTRAHL (unten) NUTZER und REPO ersetzen.
+          Zeitstrahl: https://waselias.github.io/LiaScriptQuantenphysik/zeitstrahl/ (GitHub Pages).
 
-@ZEITSTRAHL: https://github.com/waselias/LiaScriptQuantenphysik/main/zeitstrahl
 
 @style
 .zeit {
@@ -615,9 +614,9 @@ $\lambda_G = \dfrac{h \cdot c}{W_A} \approx 890\,\text{nm}$. Das Gerät nutzt al
 
 Das sind die Meilensteine, die du in Kapitel 1 kennengelernt hast – neue Einträge sind hervorgehoben. Fahre mit der Maus über das Band oder klicke eine Linie bzw. einen Eintrag an: Erklärung und Skizze öffnen sich. In jedem weiteren Kapitel kommen neue Einträge hinzu.
 
-<iframe src="@ZEITSTRAHL?kapitel=1" style="width: 100%; height: 760px; border: 0; border-radius: 8px;" title="Zeitstrahl der Quantenphysik"></iframe>
+<iframe src="https://waselias.github.io/LiaScriptQuantenphysik/zeitstrahl/index.html?kapitel=1" style="width: 100%; height: 760px; border: 0; border-radius: 8px;" title="Zeitstrahl der Quantenphysik"></iframe>
 
-Falls der Zeitstrahl hier nicht angezeigt wird: [Zeitstrahl in neuem Tab öffnen](@ZEITSTRAHL?kapitel=1)
+Falls der Zeitstrahl hier nicht angezeigt wird: [Zeitstrahl in neuem Tab öffnen](https://waselias.github.io/LiaScriptQuantenphysik/zeitstrahl/index.html?kapitel=1)
 
 <!-- Für spätere Kapitel diesen Block kopieren und kapitel=1 durch die Kapitelnummer ersetzen.
      Welche Einträge zu welchem Kapitel gehören, steht in zeitstrahl/index.html (const KAP). -->
