@@ -8,7 +8,7 @@ comment:  Lernpfad Quantenphysik für den Grundkurs Physik, Jahrgangsstufe 12.
           Weitere Kapitel werden als neue "##"-Abschnitte am Ende angefügt.
           Vor der Nutzung in @ZEITSTRAHL (unten) NUTZER und REPO ersetzen.
 
-@ZEITSTRAHL: https://github.com/waselias/LiaScriptQuantenphysik/tree/main/zeitstrahl
+@ZEITSTRAHL: https://github.com/waselias/LiaScriptQuantenphysik/main/zeitstrahl
 
 @style
 .zeit {
