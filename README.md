@@ -78,9 +78,6 @@ Am Ende jedes Kapitels wächst unser **Zeitstrahl der Quantenphysik** um die Ent
 * Kästen mit **Lerntagebuch** füllst du aus und überträgst die Antwort am Ende in dein Heft.
 * Bei vielen Aufgaben kannst du über das Hinweis-Symbol Tipps aufklappen. Nach dem Prüfen erscheint eine Erklärung.
 
-<!-- Hinweis für Lehrkräfte: Neue Kapitel als "## Kapitel X: ..." am Ende der Datei anfügen,
-     Unterabschnitte als "###". Die Tabelle oben dann aktualisieren. -->
-
 
 ## Kapitel 1: Der Fotoeffekt
 
@@ -114,8 +111,6 @@ Am Ende jedes Kapitels wächst unser **Zeitstrahl der Quantenphysik** um die Ent
 
 --{{0}}--
 Bevor es losgeht, frischen wir auf, was du schon über Licht weißt. Um 1900 war das Wellenmodell des Lichts hervorragend bestätigt. Genau deshalb war der Fotoeffekt so eine Überraschung.
-
-Bevor es losgeht, frische auf, was du schon über Licht weißt. Um 1900 war das **Wellenmodell des Lichts** hervorragend bestätigt – genau deshalb wird der Fotoeffekt so eine Überraschung.
 
 **Licht ist eine elektromagnetische Welle.** James Clerk Maxwell sagte 1864 voraus, dass sich elektrische und magnetische Felder als Welle ausbreiten und dass Licht eine solche Welle ist. Heinrich Hertz wies elektromagnetische Wellen 1886–1888 im Experiment nach.
 
