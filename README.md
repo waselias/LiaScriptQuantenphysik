@@ -109,7 +109,6 @@ Am Ende jedes Kapitels wächst unser **Zeitstrahl der Quantenphysik** um die Ent
 
 <span class="zeit">vor der Stunde · ca. 10 min</span>
 
---{{0}}--
 Bevor es losgeht, frischen wir auf, was du schon über Licht weißt. Um 1900 war das Wellenmodell des Lichts hervorragend bestätigt. Genau deshalb war der Fotoeffekt so eine Überraschung.
 
 **Licht ist eine elektromagnetische Welle.** James Clerk Maxwell sagte 1864 voraus, dass sich elektrische und magnetische Felder als Welle ausbreiten und dass Licht eine solche Welle ist. Heinrich Hertz wies elektromagnetische Wellen 1886–1888 im Experiment nach.
