@@ -609,9 +609,6 @@ Das sind die Meilensteine, die du in Kapitel 1 kennengelernt hast – neue Eintr
 
 Falls der Zeitstrahl hier nicht angezeigt wird: [Zeitstrahl in neuem Tab öffnen](https://waselias.github.io/LiaScriptQuantenphysik/zeitstrahl/index.html?kapitel=1)
 
-<!-- Für spätere Kapitel diesen Block kopieren und kapitel=1 durch die Kapitelnummer ersetzen.
-     Welche Einträge zu welchem Kapitel gehören, steht in zeitstrahl/index.html (const KAP). -->
-
 **Selbstcheck**
 
 Welche Aussagen sind richtig? (Mehrere Antworten möglich)
