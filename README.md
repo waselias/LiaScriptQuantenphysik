@@ -282,9 +282,9 @@ Je weiter die Lampe entfernt ist, desto weniger Licht trifft pro Sekunde auf die
 
 **f) Andere Metallplatten.** Quecksilberdampflampe, 20 cm, **Negativ laden**. Teste nacheinander *Zink, oxidiert* und *Stahl* und notiere, was du beobachtest.
 
-*Zink, oxidiert:* [[ entlädt sich schnell | entlädt sich langsam | entlädt sich nicht ]]
+*Zink, oxidiert:* [[ entlädt sich schnell | (entlädt sich langsam) | entlädt sich nicht ]]
 
-*Stahl:* [[ entlädt sich schnell | entlädt sich langsam | entlädt sich nicht ]]
+*Stahl:* [[ entlädt sich schnell | entlädt sich langsam | (entlädt sich nicht) ]]
 
 <details>
 <summary><b>Deutung zu f) anzeigen</b></summary>
